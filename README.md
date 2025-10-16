@@ -1,4 +1,4 @@
-# Reporte de Hallazgos - Análisis de Regresión Lineal
+# Reporte de Hallazgos - Análisis de Regresión Lineal y Regresion Logistica
 
 ## 2.1 Análisis con Datos Sintéticos
 
@@ -6,8 +6,6 @@
 Se implementó un modelo de regresión lineal simple desde cero utilizando el método de mínimos cuadrados ordinarios. Los datos sintéticos generados siguen la ecuación teórica:
 
 **Ecuación teórica:**  y = 10.43 + 2.41x
-
-Donde ε representa ruido gaussiano con media 0 y desviación estándar 2.
 
 ### Resultados del Modelo
 - **Coeficiente de intercepción (θ₀):** 10.43 (valor esperado teórico)
